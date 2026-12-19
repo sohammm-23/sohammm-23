@@ -22,12 +22,12 @@ Trained a PyTorch CNN to classify images of industrial equipment.
 
 | Project | What it does | Number |
 |---|---|---|
-| [**MailPilot**](https://github.com/sohammm-23/mailpilot) | Turns plain-English requests into workflows across Gmail, Calendar, Sheets and iOS Shortcuts. 12 integrations. | `1,272 tests` |
-| [**Samvad**](https://github.com/sohammm-23/samvad) | Phone voice agent that handles interruptions and hands the call to a human when needed. | `~300 ms barge-in` |
-| [**RetroPlay**](https://github.com/sohammm-23/emu) | Retro game emulators in the browser via WebAssembly. Game files stay on your device. | `9 emulator cores` |
-| [**Skim**](https://github.com/sohammm-23/skim) | Turns lecture videos into notes with the diagrams from the video. Exports to PDF, Obsidian and Notion. | `32 min → 10 min` |
-| [**Market maker**](https://github.com/sohammm-23/yubi-challenge-soham) | Rust agent for the Yubi Engineering Campus Challenge. A model checker tests risk limits under every message ordering. [Report](https://sohammm-23.github.io/yubi-challenge-soham/) | `419,765 states` |
-| [**Veyra**](https://github.com/sohammm-23/veyra) | Live bus tracking: corridor map, arrival forecast and delay status, streamed over WebSocket. | `183 tests` |
+| [**MailPilot**](https://github.com/sohammm-23/mailpilot) | Turns plain-English requests into workflows across Gmail, Calendar, Sheets and iOS Shortcuts. 12 integrations. | <code>1,272&nbsp;tests</code> |
+| [**Samvad**](https://github.com/sohammm-23/samvad) | Phone voice agent that handles interruptions and hands the call to a human when needed. | <code>~300&nbsp;ms&nbsp;barge&#8209;in</code> |
+| [**RetroPlay**](https://github.com/sohammm-23/emu) | Retro game emulators in the browser via WebAssembly. Game files stay on your device. | <code>9&nbsp;emulator&nbsp;cores</code> |
+| [**Skim**](https://github.com/sohammm-23/skim) | Turns lecture videos into notes with the diagrams from the video. Exports to PDF, Obsidian and Notion. | <code>32&nbsp;min&nbsp;→&nbsp;10&nbsp;min</code> |
+| [**Market maker**](https://github.com/sohammm-23/yubi-challenge-soham) | Rust agent for the Yubi Engineering Campus Challenge. A model checker tests risk limits under every message ordering. [Report](https://sohammm-23.github.io/yubi-challenge-soham/) | <code>419,765&nbsp;states</code> |
+| [**Veyra**](https://github.com/sohammm-23/veyra) | Live bus tracking: corridor map, arrival forecast and delay status, streamed over WebSocket. | <code>183&nbsp;tests</code> |
 
 ### Open source
 
