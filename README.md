@@ -43,7 +43,7 @@ PostgreSQL · Redis · Docker · WebAssembly
 ### Recently pushed
 
 <!-- recent:start -->
+- [skim](https://github.com/sohammm-23/skim) · Python · today
 - [portfolio](https://github.com/sohammm-23/portfolio) · TypeScript · today
 - [mailpilot](https://github.com/sohammm-23/mailpilot) · TypeScript · 7d ago
-- [yubi-challenge-soham](https://github.com/sohammm-23/yubi-challenge-soham) · Rust · 13d ago
 <!-- recent:end -->
