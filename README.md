@@ -44,6 +44,6 @@ PostgreSQL · Redis · Docker · WebAssembly
 
 <!-- recent:start -->
 - [skim](https://github.com/sohammm-23/skim) · Python · yesterday
-- [portfolio](https://github.com/sohammm-23/portfolio) · TypeScript · yesterday
-- [mailpilot](https://github.com/sohammm-23/mailpilot) · TypeScript · 8d ago
+- [portfolio](https://github.com/sohammm-23/portfolio) · TypeScript · 2d ago
+- [mailpilot](https://github.com/sohammm-23/mailpilot) · TypeScript · 9d ago
 <!-- recent:end -->
